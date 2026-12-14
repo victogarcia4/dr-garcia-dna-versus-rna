@@ -1,5 +1,24 @@
 # DNA versus RNA handoff · December 14, 2026
 
+## Six-lesson navigation · December 14, 2026
+
+[Production](https://dr-garcia-dna-versus-rna.netlify.app/) · [GitHub](https://github.com/victogarcia4/dr-garcia-dna-versus-rna) · [Release snapshot](https://6b2028cf61fd791c385d38bf--dr-garcia-dna-versus-rna.netlify.app/)
+
+[Chapter 4 Metabolism](https://dr-garcia-chapter-4.netlify.app/) lists five lessons including [DNA Replication](https://dr-garcia-dna-replication.netlify.app/). [Cell Cycle](https://dr-garcia-cell-cycle.netlify.app/) belongs to Chapter 3. Each lesson header links to the other five lessons and the Chapter 4 home. The current page is marked.
+
+The instructor portrait is 30% smaller in both dimensions in the footer (4.9 rem) and closing credits (161 pixels at 1080p). The earlier master and web video are backed up locally under `production/cache/credit-update`. Audio and subtitle stream contents, frame counts and timing were checked against the originals. The current master and upload ZIP stay local. The repository contains the 720p web video and source.
+
+| Current file | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `Video/DNA versus RNA.mp4` | 188,292,415 | `92997db239c8a7d57f18cbd4cafbdeaee49284be7d2c13f248535bba8cdcb5af` |
+| `app/media/dna-versus-rna.mp4` | 48,348,762 | `6b668dad6bf8bd21d222c1a3d8b0f4caeda7d2594a2fbb748c51eca741fc6b0e` |
+
+The `dna-versus-rna-netlify.zip` archive was rebuilt and checked against the app files. Chrome checks covered link targets, keyboard focus, a 320 to 1366 pixel viewport range, 200% text, extra letter spacing and high contrast. Human review of the science, speech, captions, screen reader behavior and physical mobile devices remains open.
+
+## Previous releases
+
+The following records describe earlier versions. Use the file sizes, checksums and navigation above for this release.
+
 [Production](https://dr-garcia-dna-versus-rna.netlify.app/) · [Verified deployment](https://6b202261507805f6d3a78fb0--dr-garcia-dna-versus-rna.netlify.app/) · [GitHub](https://github.com/victogarcia4/dr-garcia-dna-versus-rna) · [Student chapter home](https://dr-garcia-chapter-4.netlify.app/)
 
 ## Files

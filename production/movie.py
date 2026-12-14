@@ -341,13 +341,13 @@ def label(k, line):
         im.alpha_composite(logo, (960 - logo.width // 2, 160))
         pic = ImageOps.fit(
             Image.open("../app/assets/author-victor-garcia.png").convert("RGB"),
-            (230, 230),
+            (161, 161),
             centering=(0.5, 0.25),
         )
         mask = Image.new("L", pic.size)
-        ImageDraw.Draw(mask).ellipse((0, 0, 229, 229), 255)
-        d.ellipse((285, 490, 531, 736), "#C7EAFB")
-        im.paste(pic, (293, 498), mask)
+        ImageDraw.Draw(mask).ellipse((0, 0, 160, 160), 255)
+        d.ellipse((389, 527, 561, 699), "#C7EAFB")
+        im.paste(pic, (395, 533), mask)
         txt(590, 498, "CREATED BY", 30, tan)
         txt(590, 574, "Dr. Victor Garcia Martinez, MSN-FNP, RN", 50)
         txt(590, 651, "Associate Professor", 41, teal, False)

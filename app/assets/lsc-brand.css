@@ -48,7 +48,7 @@ html.lsc-a11y-enabled { font-size:calc(100% * var(--lsc-text-scale,1)); }
 .lsc-button:hover,.lsc-a11y-launcher:hover { text-decoration:underline; }
 .lsc-credit-band { background:var(--lsc-surface); border-block:1px solid var(--lsc-border); padding-block:1.5rem; margin-top:2rem; }
 .lsc-credit-row { display:flex; align-items:center; flex-wrap:wrap; gap:1.25rem; }
-.lsc-author-photo { width:7rem; height:7rem; border:6px solid var(--lsc-light-blue); border-radius:50%; object-fit:cover; object-position:center 25%; flex:none; }
+.lsc-author-photo { width:4.9rem; height:4.9rem; border:4.2px solid var(--lsc-light-blue); border-radius:50%; object-fit:cover; object-position:center 25%; flex:none; }
 .lsc-credit-text { flex:1 1 16rem; min-width:0; overflow-wrap:anywhere; }
 .lsc-credit-text p { margin:.15rem 0; }
 .lsc-credit-name { color:var(--lsc-heading); font-size:1.45rem; font-weight:700; line-height:1.3; }
