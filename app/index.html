@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DNA versus RNA · Dr. Garcia</title>
+    <meta
+      name="description"
+      content="Compare DNA and RNA, practice base pairing and follow a message from DNA to the ribosome."
+    />
+    <meta name="theme-color" content="#071425" />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="assets/lsc-brand.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script
+      defer
+      src="assets/lsc-accessibility.js"
+      data-storage-key="dna-versus-rna-a11y-v1"
+    ></script>
+    <script defer src="data.js"></script>
+    <script defer src="study.js"></script>
+  </head>
+  <body class="lsc-product">
+    <a class="lsc-skip" href="#journey">Skip to animation</a>
+    <header>
+      <div class="wrap row">
+        <img src="mark.svg" width="54" height="54" alt="" />
+        <div class="grow">
+          <p class="eyebrow">
+            <a href="https://dr-garcia-chapter-4.netlify.app/"
+              >Chapter 4 home</a
+            >
+            &nbsp; / &nbsp; Metabolism
+          </p>
+          <h1>DNA versus RNA</h1>
+        </div>
+        <button id="script" class="plain" aria-haspopup="dialog">
+          Transcript
+        </button>
+        <button id="keys" class="plain" aria-haspopup="dialog">
+          Shortcuts
+        </button>
+        <button data-lsc-a11y-open hidden aria-haspopup="dialog">
+          Accessibility
+        </button>
+      </div>
+      <nav class="wrap lesson-nav" aria-label="Chapter 4 lessons">
+        <a href="https://dr-garcia-cellular-respiration.netlify.app/"
+          >Cellular Respiration</a
+        >
+        <a href="https://dr-garcia-fermentation.netlify.app/">Fermentation</a>
+        <span aria-current="page">DNA versus RNA</span>
+        <a href="https://dr-garcia-protein-synthesis.netlify.app/"
+          >Protein Synthesis</a
+        >
+      </nav>
+    </header>
+    <main class="wrap" id="journey" tabindex="-1">
+      <div class="layout">
+        <section class="viewer" aria-label="Narrated journey">
+          <video
+            id="film"
+            controls
+            playsinline
+            preload="metadata"
+            poster="media/cover.jpg"
+            aria-label="DNA versus RNA, narrated in English"
+            src="media/dna-versus-rna.mp4"
+          >
+            <track
+              kind="captions"
+              srclang="en"
+              label="English"
+              src="media/English.vtt"
+            />
+          </video>
+          <div id="still" hidden>
+            <img alt="" /><audio
+              id="listen"
+              controls
+              preload="none"
+              src="media/dna-versus-rna.mp4"
+              aria-label="Listen with chapter stills"
+            ></audio>
+          </div>
+          <div class="bar row">
+            <button id="watch" class="primary">Play journey</button>
+            <label
+              >Speed
+              <select id="rate" aria-label="Playback speed">
+                <option>0.5×</option>
+                <option>0.75×</option>
+                <option selected>1×</option>
+                <option>1.25×</option>
+                <option>1.5×</option>
+                <option>2×</option>
+              </select></label
+            >
+            <button id="cc" aria-pressed="false" aria-label="English captions">
+              CC
+            </button>
+            <button id="motion" class="plain" aria-pressed="false">
+              Still frames
+            </button>
+          </div>
+          <div class="live">
+            <p class="eyebrow" id="where">Nucleic acids</p>
+            <p id="words">
+              What makes DNA and RNA different, and how do they work together?
+            </p>
+          </div>
+        </section>
+        <nav aria-label="Journey chapters" class="rail">
+          <div class="row">
+            <h2 class="grow">Chapters</h2>
+            <span class="duration">03:20</span>
+          </div>
+          <div id="chapters"></div>
+        </nav>
+      </div>
+      <noscript
+        ><p>
+          Use the video controls to play.
+          <a href="transcript.txt">Read the full transcript</a>. Interactive
+          activities require JavaScript.
+        </p></noscript
+      >
+      <section class="lab" aria-label="Study activities">
+        <div class="modes row">
+          <button aria-pressed="true" data-view="compare">Base pairing</button>
+          <button aria-pressed="false" data-view="explore">
+            Explore structures
+          </button>
+          <button aria-pressed="false" data-view="case">What if…?</button>
+          <button aria-pressed="false" data-view="check">
+            Check understanding
+          </button>
+        </div>
+        <div id="compare">
+          <h2>Which base belongs opposite the template?</h2>
+          <p>
+            Read the DNA template from 3′ to 5′. Choose the kind of strand
+            you’re building, then select a complementary base for each position.
+          </p>
+          <div
+            class="row"
+            role="group"
+            aria-label="Choose a complementary strand"
+          >
+            <button id="dd" aria-pressed="false">DNA partner</button
+            ><button id="dr" aria-pressed="true">RNA transcript</button>
+          </div>
+          <div id="challenge">
+            <div id="strands"></div>
+            <div>
+              <p id="step" class="eyebrow"></p>
+              <div
+                class="row"
+                id="bases"
+                role="group"
+                aria-label="Choose a base"
+              ></div>
+              <p role="status" id="hint"></p>
+              <div class="row">
+                <button id="again">Try again</button
+                ><button id="replay">Review the scene</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="explore" class="pane" hidden>
+          <div>
+            <h2>Molecular structures</h2>
+            <p class="muted">Select a structure to find it in the animation.</p>
+            <div id="structures" class="row"></div>
+            <div id="structureText" aria-live="polite"></div>
+          </div>
+          <div id="map">
+            <img id="anatomy" src="media/cover.jpg" alt="" />
+            <div id="pin" aria-hidden="true"></div>
+          </div>
+        </div>
+        <div id="case" class="pane" hidden>
+          <div>
+            <h2>Interpret a clue</h2>
+            <label for="condition">Choose a scenario</label>
+            <select id="condition">
+              <option>You find a 2′ hydroxyl</option>
+              <option>Two DNA strands separate</option>
+              <option>RNA folds back on itself</option>
+            </select>
+            <p class="eyebrow">Starting point</p>
+            <p id="normal"></p>
+            <button class="review">Review the scene</button>
+          </div>
+          <div>
+            <h3 id="changed"></h3>
+            <p id="result" aria-live="polite"></p>
+            <audio
+              id="explain"
+              preload="none"
+              controls
+              aria-label="Condition explanation"
+            ></audio>
+            <p class="muted">Kokoro · af_heart · US English</p>
+          </div>
+        </div>
+        <div id="check" hidden>
+          <div class="row">
+            <h2 class="grow">Practice</h2>
+            <button id="reset">Start over</button>
+          </div>
+          <div id="practice"></div>
+          <p id="feedback" role="status"></p>
+          <div class="row">
+            <button class="primary" id="submit">Check answer</button
+            ><button id="revisit" hidden>Review the scene</button>
+          </div>
+        </div>
+      </section>
+      <details open>
+        <summary>Compare DNA and RNA</summary>
+        <div class="compare-grid">
+          <section>
+            <h2>DNA</h2>
+            <p>
+              Deoxyribonucleic acid stores genetic information. Most of a human
+              cell’s DNA is in the nucleus. Mitochondria also contain DNA.
+            </p>
+            <ul>
+              <li>Deoxyribose has H at the 2′ position where ribose has OH.</li>
+              <li>
+                Its usual bases are adenine, thymine, guanine and cytosine.
+              </li>
+              <li>
+                Two antiparallel strands form a double helix. A pairs with T,
+                and G pairs with C.
+              </li>
+            </ul>
+          </section>
+          <section>
+            <h2>RNA</h2>
+            <p>
+              Ribonucleic acid can carry information, bind other molecules and
+              catalyze reactions. RNA works in the nucleus and cytoplasm.
+            </p>
+            <ul>
+              <li>Ribose has a hydroxyl group (OH) at the 2′ position.</li>
+              <li>
+                Its usual bases are adenine, uracil, guanine and cytosine.
+              </li>
+              <li>
+                Most cellular RNA is one strand that can fold. A can pair with
+                U, and G with C.
+              </li>
+            </ul>
+          </section>
+        </div>
+        <p>
+          <strong>How they interact.</strong> During transcription, RNA
+          polymerase reads the DNA template 3′ to 5′ and builds RNA 5′ to 3′.
+          The two strands briefly pair. When the RNA separates, the DNA strands
+          rejoin. At the ribosome, messenger RNA (mRNA) carries the code,
+          transfer RNA (tRNA) delivers amino acids, and ribosomal RNA (rRNA)
+          catalyzes peptide bond formation.
+        </p>
+      </details>
+      <details>
+        <summary>How to read the molecular models</summary>
+        <p>
+          Each nucleotide contains a sugar, a phosphate group and a base.
+          Phosphodiester bonds link adjacent sugars through phosphate along the
+          strand. The sugar diagrams show selected atoms to highlight the 2′
+          position. The ring diagrams distinguish two-ring purines from
+          single-ring pyrimidines. Each dotted row between bases stands for one
+          hydrogen bond.
+        </p>
+        <p>
+          The models use simplified shapes and different scales. The RNA hairpin
+          and the folded tRNA are separate examples. The gold strand inside RNA
+          polymerase shows where RNA briefly pairs with DNA. The final view
+          separates the ribosomal subunits for visibility.
+        </p>
+        <p>
+          Structural coordinates from RCSB PDB illustrate
+          <a href="https://www.rcsb.org/structure/5FLM"
+            >mammalian RNA polymerase II</a
+          >,
+          <a href="https://www.rcsb.org/structure/1EHZ">yeast transfer RNA</a>
+          and the
+          <a href="https://www.rcsb.org/structure/4UG0">human ribosome</a>.
+        </p>
+      </details>
+      <details>
+        <summary>Sources and downloadable materials</summary>
+        <p>
+          Course outline, Chapter 4, section 4.5, Nucleic Acids and Protein
+          Synthesis.
+        </p>
+        <ul>
+          <li>
+            Alberts et al.,
+            <a href="https://www.ncbi.nlm.nih.gov/books/NBK26883/"
+              >The Chemical Components of a Cell</a
+            >,
+            <a href="https://www.ncbi.nlm.nih.gov/books/NBK26887/"
+              >From DNA to RNA</a
+            >
+            and
+            <a href="https://www.ncbi.nlm.nih.gov/books/NBK26829/"
+              >From RNA to Protein</a
+            >
+          </li>
+          <li>
+            National Human Genome Research Institute,
+            <a href="https://www.genome.gov/genetics-glossary/Base-Pair"
+              >Base Pair</a
+            >
+          </li>
+        </ul>
+        <p>Narrated with Kokoro’s af_heart voice in US English.</p>
+        <div class="row">
+          <a download href="media/dna-versus-rna.mp4">Download MP4 (720p)</a
+          ><a download href="media/English.vtt">English captions</a
+          ><a href="transcript.txt">Descriptive transcript</a>
+        </div>
+      </details>
+    </main>
+    <footer class="lsc-credit-band">
+      <div class="wrap lsc-credit-row">
+        <div class="lsc-logo-space">
+          <img
+            src="assets/lsc-north-harris.png"
+            class="lsc-logo"
+            alt="Lone Star College-North Harris"
+          />
+        </div>
+        <img
+          class="lsc-author-photo"
+          src="assets/author-victor-garcia.png"
+          alt=""
+        />
+        <div class="lsc-credit-text">
+          <p>Created by</p>
+          <p class="lsc-credit-name">Dr. Victor Garcia Martinez, MSN-FNP, RN</p>
+          <p>Associate Professor</p>
+          <p>Lone Star College-North Harris</p>
+        </div>
+      </div>
+      <div class="wrap">
+        <details>
+          <summary>Accessibility &amp; ADA support</summary>
+          <p>
+            This teaching resource is designed to support equitable access, with
+            WCAG 2.2 Level AA as its accessibility target. The Accessibility
+            controls let you adjust text size, spacing, contrast, link emphasis
+            and motion. You can also use your browser's zoom and assistive
+            technology.
+          </p>
+          <p>
+            If you encounter a barrier or need an alternative format, notify
+            your instructor and identify the affected page or activity. For
+            formal accommodations under the ADA or Section 504, contact
+            <a
+              href="https://www.lonestar.edu/accessibility-services-resources.htm"
+              >Lone Star College Accessibility Services and Resources</a
+            >. Accessibility preferences do not replace approved academic
+            accommodations.
+          </p>
+        </details>
+      </div>
+    </footer>
+    <dialog id="modal" aria-labelledby="dialogtitle">
+      <div class="row">
+        <h2 id="dialogtitle" class="grow"></h2>
+        <button id="close" autofocus>Close</button>
+      </div>
+      <div id="inside"></div>
+    </dialog>
+  </body>
+</html>

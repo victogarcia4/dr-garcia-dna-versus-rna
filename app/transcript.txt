@@ -1,0 +1,48 @@
+DNA VERSUS RNA
+Descriptive transcript • 03:20
+
+00:00  DNA versus RNA
+Visual description — A blue and green double helix turns beside a single gold RNA strand. Both have bases pointing inward.
+
+How can a muscle cell make an enzyme while its gene stays inside the nucleus? Two related molecules share the work. DNA stores the instructions, and RNA helps the cell use them. Look closely at their building blocks. A difference of just one oxygen atom will help you tell their sugars apart.
+
+00:20  Inside a nucleotide
+Visual description — A phosphate group on the left and a two-ring base on the right join a five-carbon sugar in the middle. Together they form a nucleotide.
+
+Both nucleic acids are chains of smaller units called nucleotides. Each unit has three parts. Find the phosphate group, the five-carbon sugar, and the nitrogenous base. The sugar connects to the base on one side and to phosphate on the other. The order of the bases along a strand carries information.
+
+00:40  One oxygen apart
+Visual description — The two sugars turn side by side. At the gold 2′ carbon, deoxyribose has a white hydrogen where ribose has a red oxygen bonded to a white hydrogen.
+
+The sugar in DNA is deoxyribose. The sugar in RNA is ribose. Look at the carbon marked two prime on each sugar. In DNA, a hydrogen occupies the position where RNA has a hydroxyl group, one oxygen bonded to hydrogen. That extra oxygen makes the RNA backbone more vulnerable to chemical breakdown under alkaline conditions.
+
+01:05  Which bases pair?
+Visual description — Two-ring adenine and guanine each face a one-ring base. Two dotted rows join A to T and three join G to C. In RNA, A pairs with U.
+
+Adenine and guanine have two rings. These bases are purines. Cytosine, thymine and uracil each have one ring. They are pyrimidines. In DNA, adenine pairs with thymine through two hydrogen bonds. Guanine pairs with cytosine through three. In RNA, uracil takes the place of thymine and can pair with adenine.
+
+01:28  The double helix
+Visual description — Sugars and phosphates alternate along two rails. The top strand runs 5′ to 3′ from left to right, the bottom runs 3′ to 5′. The ladder twists into a helix.
+
+Follow the outside of the DNA molecule. Sugars alternate with phosphates along each backbone. Strong covalent bonds link the units within a strand. Hydrogen bonds connect complementary bases across the gap. One strand runs from five prime to three prime. Its partner runs in the opposite direction. We call this antiparallel. The paired strands twist around a common axis, forming a double helix.
+
+01:56  A strand that folds
+Visual description — A gold strand bends back on itself. The paired section forms a stem with a loop at one end. The next view shows a separate folded transfer RNA.
+
+Most cellular RNA begins as a single strand. Does that mean it stays straight? Watch what happens when two complementary regions of the same strand meet. Bases pair to make a short double-stranded stem. The unpaired section at the turn forms a loop. Several such interactions help transfer RNA fold into a compact shape that fits the ribosome.
+
+02:19  DNA meets RNA
+Visual description — A short section of DNA opens inside RNA polymerase. Template DNA 3′–TAC–5′ pairs with RNA 5′–AUG–3′. The gold RNA separates and DNA closes behind it.
+
+In the nucleus, RNA polymerase opens a short section of DNA and reads one strand as its template. For a template that reads T, A, C, the complementary RNA reads A, U, G. For a moment, the new RNA pairs directly with the DNA template inside the enzyme. As the RNA peels away, the DNA strands pair up again. The RNA copy grows from five prime to three prime.
+
+02:47  Three jobs for RNA
+Visual description — Gold messenger RNA runs between two ribosomal subunits. Transfer RNAs deliver amino acids. A chain of colored beads extends from the ribosome.
+
+After processing, messenger RNA can leave the nucleus and carry the instructions to a ribosome. Transfer RNA matches its anticodon to a codon on the message and brings the corresponding amino acid. Ribosomal RNA helps form the peptide bonds that join amino acids into a chain. That chain can fold into a working enzyme. The cell has used the information while keeping its gene in the nucleus.
+
+03:16  Credits
+Created by Dr. Victor Garcia Martinez, MSN-FNP, RN
+Associate Professor
+Lone Star College-North Harris
+Narration by Kokoro, US English af_heart. Molecular models from RCSB PDB.
